@@ -1,0 +1,76 @@
+/* Shared utilities for spacing, text and responsive behaviour. */
+.mt-2 {
+  margin-top: var(--space-2);
+}
+
+.mt-3 {
+  margin-top: var(--space-3);
+}
+
+.mt-4 {
+  margin-top: var(--space-4);
+}
+
+.mt-5 {
+  margin-top: var(--space-5);
+}
+
+.mb-0 {
+  margin-bottom: 0;
+}
+
+.stack {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.stack-lg {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.text-muted {
+  color: var(--color-muted);
+}
+
+.text-strong {
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.surface {
+  background: var(--color-surface);
+}
+
+.rounded {
+  border-radius: var(--radius-md);
+}
+
+.hide-mobile {
+  display: none;
+}
+
+.full-bleed {
+  width: 100%;
+}
+
+@media (min-width: 720px) {
+  .hide-mobile {
+    display: initial;
+  }
+
+  .hide-tablet-up {
+    display: none;
+  }
+}

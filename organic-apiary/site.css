@@ -1,0 +1,247 @@
+:root {
+  --color-bg: #fff9e9;
+  --color-surface: #fffdf5;
+  --color-surface-soft: #eef2d5;
+  --color-text: #2d2716;
+  --color-muted: #756d4e;
+  --color-border: #e2d7a8;
+  --color-primary: #8b6f20;
+  --color-primary-strong: #51420f;
+  --color-accent: #e5a821;
+  --shadow-soft: 0 24px 65px rgba(111, 86, 20, 0.14);
+  --font-display: Georgia, "Times New Roman", serif;
+  --radius-sm: 999px;
+  --radius-md: 18px;
+  --radius-lg: 30px;
+}
+
+.apiary-header {
+  background: rgba(255, 249, 233, 0.9);
+}
+
+.apiary-hero {
+  position: relative;
+  padding: clamp(3rem, 8vw, 6.5rem) 0;
+  overflow: hidden;
+}
+
+.apiary-hero::before {
+  content: "";
+  position: absolute;
+  inset: 6rem 0 auto auto;
+  width: min(42vw, 520px);
+  height: min(42vw, 520px);
+  background:
+    radial-gradient(circle, rgba(229, 168, 33, 0.22) 0 35%, transparent 36%),
+    linear-gradient(30deg, transparent 45%, rgba(81, 66, 15, 0.09) 46% 54%, transparent 55%);
+  background-size: 100% 100%, 34px 34px;
+  pointer-events: none;
+}
+
+.apiary-hero__grid {
+  position: relative;
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+}
+
+.apiary-hero h1 {
+  max-width: 11ch;
+  font-size: clamp(2.5rem, 8vw, 5.3rem);
+}
+
+.apiary-hero__image-wrap {
+  position: relative;
+}
+
+.apiary-hero__image-wrap img {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: 58% 55%;
+  border: 10px solid #fffdf5;
+  border-radius: 48% 52% 44% 56% / 52% 42% 58% 48%;
+  box-shadow: var(--shadow-soft);
+}
+
+.honey-seal {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  display: grid;
+  width: 112px;
+  aspect-ratio: 1 / 1;
+  place-items: center;
+  border: 2px solid #51420f;
+  border-radius: 50%;
+  background: #e5a821;
+  color: #2d2716;
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1.05;
+  text-align: center;
+  transform: rotate(-8deg);
+}
+
+.product-section {
+  background: #fffdf5;
+}
+
+.product-header {
+  max-width: 820px;
+}
+
+.product-grid {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.product-card {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 24px;
+  background: var(--color-surface);
+  box-shadow: 0 14px 34px rgba(111, 86, 20, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.product-card:nth-child(1) img {
+  object-position: 37% 58%;
+}
+
+.product-card:nth-child(2) img {
+  object-position: 55% 54%;
+}
+
+.product-card:nth-child(3) img {
+  object-position: 79% 62%;
+}
+
+.product-card:nth-child(4) img {
+  object-position: 66% 42%;
+}
+
+.product-card div {
+  display: grid;
+  gap: 0.55rem;
+  padding: var(--space-4);
+}
+
+.product-card strong {
+  color: var(--color-primary-strong);
+}
+
+.craft-layout {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.craft-card {
+  border-radius: 30px;
+  background: #51420f;
+  color: #fffdf5;
+  padding: clamp(1.4rem, 4vw, 2.5rem);
+}
+
+.craft-card h2,
+.craft-card .eyebrow {
+  color: #fffdf5;
+}
+
+.craft-card p {
+  color: rgba(255, 253, 245, 0.78);
+}
+
+.craft-list {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.craft-list article {
+  display: grid;
+  gap: 0.45rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-3);
+}
+
+.craft-list span {
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.season-grid {
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+}
+
+.season-image {
+  overflow: hidden;
+  border-radius: 30px;
+  box-shadow: var(--shadow-soft);
+}
+
+.season-image img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: 48% 58%;
+}
+
+.season-list {
+  display: grid;
+  gap: 0.65rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.local-panel {
+  display: grid;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.local-panel h2 {
+  max-width: 11ch;
+}
+
+.apiary-contact {
+  background:
+    linear-gradient(135deg, rgba(81, 66, 15, 0.96), rgba(139, 111, 32, 0.92)),
+    #51420f;
+  border-radius: 30px;
+}
+
+@media (min-width: 720px) {
+  .apiary-hero__grid {
+    grid-template-columns: 0.86fr 1fr;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .product-card:nth-child(even) {
+    transform: translateY(1.2rem);
+  }
+
+  .craft-layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+  }
+
+  .season-grid {
+    grid-template-columns: 1fr 0.85fr;
+  }
+
+  .local-panel {
+    grid-template-columns: 0.8fr 1fr;
+  }
+}
